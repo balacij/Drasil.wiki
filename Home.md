@@ -1,4 +1,4 @@
-# Drasil
+# Jason's Drasil Repo
 Welcome to the Drasil wiki! For more information about Drasil, check out our [project website](https://jacquescarette.github.io/Drasil/) or continue reading our [introduction to Drasil](#what-is-drasil-cont).
 
 ## Table of Contents
