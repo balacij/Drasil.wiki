@@ -1,4 +1,4 @@
-* [Home](Home)
+* [Home](https://github.com/JacquesCarette/Drasil/wiki)
 * Getting Started
   * [New Workspace Setup](New-Workspace-Setup)
   * [Git2Know](Git2Know-for-Drasil)
