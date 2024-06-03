@@ -1,5 +1,3 @@
-Change.
-
 * [Home](Home)
 * Getting Started
   * [New Workspace Setup](New-Workspace-Setup)
