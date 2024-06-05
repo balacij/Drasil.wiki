@@ -1,5 +1,3 @@
-<small><i>Warning for Drasil Authors: This wiki should not be edited through the web GUI. Please use the wiki/ folder in the repository and follow the normal commit-PR workflow.</i></small>
-
 * [Home](https://github.com/JacquesCarette/Drasil/wiki)
 * Getting Started
   * [New Workspace Setup](New-Workspace-Setup)
