@@ -1,3 +1,5 @@
+<small><i>Warning: This wiki should not be edited through the web GUI. Please use the `./wiki/` folder in the repository and follow the normal commit-PR workflow to update this wiki.</i></small>
+
 # Drasil
 Welcome to the Drasil wiki! For more information about Drasil, check out our [project website](https://jacquescarette.github.io/Drasil/) or continue reading our [introduction to Drasil](#what-is-drasil-cont).
 
