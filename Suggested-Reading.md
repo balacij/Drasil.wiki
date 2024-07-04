@@ -1,4 +1,4 @@
-<small><i>Warning for Drasil Authors: This wiki should not be edited through the web GUI. Please use the wiki/ folder in the repository and follow the normal commit-PR workflow.</i></small>
+_Warning: Wiki should not be edited directly. Edit the files in the ./wiki/ folder instead and make a PR._
 
 > All of these papers are suggesting DSLs as future work, as far as I can tell, we are well ahead of others are making this a reality.
 >
@@ -7,7 +7,7 @@
 > https://gitlab.cas.mcmaster.ca/SEforSC/se4sc/blob/c9a468aaf3b9d062cc5dd145884697acce477155/SciCompAndSoftEngPapers/JohansonAndHasselbring2018.pdf
 >
 > ~~https://gitlab.cas.mcmaster.ca/SEforSC/se4sc/blob/git-svn/SciCompAndSoftEngPapers/Smith2018.pdf~~ -- link moved to:
-> https://gitlab.cas.mcmaster.ca/smiths/pub/-/blob/master/Smith2018.pdf 
+> https://gitlab.cas.mcmaster.ca/smiths/pub/-/blob/main/Smith2018.pdf 
 
 Courtesy of Spencer Smith, taken from issue [#630](https://github.com/JacquesCarette/Drasil/issues/630)
 

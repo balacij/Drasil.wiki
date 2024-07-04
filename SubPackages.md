@@ -1,4 +1,4 @@
-<small><i>Warning for Drasil Authors: This wiki should not be edited through the web GUI. Please use the wiki/ folder in the repository and follow the normal commit-PR workflow.</i></small>
+_Warning: Wiki should not be edited directly. Edit the files in the ./wiki/ folder instead and make a PR._
 
 This wiki page consists of a breakdown of what changed after the split of Drasil into subpackages and acts as an FAQ section. Questions can be asked by creating issues and assigning them to @samm82.
 
@@ -100,6 +100,6 @@ The Makefile used to build the Drasil framework all at once, but again, that pro
 
 # FAQ
 
-**Q:** My code is there but an example isn't building properly/ I'm getting an import error when everything should work/ The Travis CI build of `master` passes, but my local machine has errors.
+**Q:** My code is there but an example isn't building properly/ I'm getting an import error when everything should work/ The Travis CI build of `main` passes, but my local machine has errors.
 
 **A:** First try running `make clean`, then running `make` again. This forces your machine to recompile, using the packages on your local branch.

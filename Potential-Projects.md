@@ -1,4 +1,4 @@
-<small><i>Warning for Drasil Authors: This wiki should not be edited through the web GUI. Please use the wiki/ folder in the repository and follow the normal commit-PR workflow.</i></small>
+_Warning: Wiki should not be edited directly. Edit the files in the ./wiki/ folder instead and make a PR._
 
 For anyone getting started with developing for Drasil, the following thread discusses good candidate first/early issues:
 [Starting issues](https://github.com/JacquesCarette/Drasil/issues/2096).
@@ -334,7 +334,7 @@ Here are some good checklists to start with, in rough order of preference:
 
 We also have a list of more [checklists](https://gitlab.cas.mcmaster.ca/SEforSC/se4sc/-/wikis/Advice-and-Checklists-for-Repos-(including-a-list-of-recommended-artifacts)).
 
-The common artifacts recommended by the different software development guidelines are summarized in Table 3 of the "[Digging Deeper](https://github.com/smiths/AIMSS/blob/master/StateOfPractice/Papers/ICCS-2022-SOP_MethodologyPlusExamples/DigDeep.pdf)" paper.
+The common artifacts recommended by the different software development guidelines are summarized in Table 3 of the "[Digging Deeper](https://github.com/smiths/AIMSS/blob/main/StateOfPractice/Papers/ICCS-2022-SOP_MethodologyPlusExamples/DigDeep.pdf)" paper.
 
 This project can be split into sub-projects:
 
